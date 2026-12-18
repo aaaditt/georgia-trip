@@ -24,14 +24,14 @@ export const TAG_MAP = {
 };
 
 export const USERS = [
-  { id: 1, name: "Aadit", emoji: "😎", is_adult: true },
-  { id: 2, name: "Seema", emoji: "🌸", is_adult: true },
-  { id: 3, name: "Saugat", emoji: "🧔", is_adult: true },
-  { id: 4, name: "Sharvani", emoji: "✨", is_adult: true },
-  { id: 5, name: "Shivani", emoji: "💜", is_adult: true },
-  { id: 6, name: "Nandini", emoji: "🌻", is_adult: false },
-  { id: 7, name: "Aadya", emoji: "🦋", is_adult: false },
-  { id: 8, name: "Vyom", emoji: "🚀", is_adult: false },
+  { id: 1, name: "Person 1", emoji: "😎", is_adult: true },
+  { id: 2, name: "Person 2", emoji: "🌸", is_adult: true },
+  { id: 3, name: "Person 3", emoji: "🧔", is_adult: true },
+  { id: 4, name: "Person 4", emoji: "✨", is_adult: true },
+  { id: 5, name: "Person 5", emoji: "💜", is_adult: true },
+  { id: 6, name: "Person 6", emoji: "🌻", is_adult: false },
+  { id: 7, name: "Person 7", emoji: "🦋", is_adult: false },
+  { id: 8, name: "Person 8", emoji: "🚀", is_adult: false },
 ];
 
 export const REGIONS = [

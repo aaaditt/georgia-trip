@@ -711,7 +711,7 @@ export default function CalendarPage() {
                   </Link>
                 </div>
                 <p className="cal-locked-small">
-                  (Aadit can also unlock you early from the admin panel.)
+                  (The trip admin can also unlock you early from the admin panel.)
                 </p>
               </>
             )}
